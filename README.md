@@ -18,7 +18,7 @@
 ---
 
 ## 📌 Projetos que estou desenvolvendo
-*(Assim que subir seus projetos, coloco os links aqui pra você)*
+*(Assim que subir meus projetos, coloco os links aqui pra você)*
 
 - 🎨 **Landing Page Responsiva** (HTML + CSS)  
 - 📝 **To-Do List com JavaScript**  
